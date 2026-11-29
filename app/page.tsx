@@ -6,7 +6,7 @@ import { ReactLenis } from "lenis/react";
 
 const Barbell = dynamic(() => import("./Barbell"), { ssr: false });
 const WHATSAPP = "91XXXXXXXXXX"; // country code + number, no +
-const PORTFOLIO = "#"; // your portfolio's https:// address
+const PORTFOLIO = "https://krishnamistari.vercel.app/";
 
 const weights = [20, 70, 110, 140, 160, 170];
 const colors = ["#d4ff00", "#d7262b", "#1f5fd1", "#f2c200", "#1f9d4c", "#e8e8e3"];
